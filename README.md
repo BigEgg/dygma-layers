@@ -2,7 +2,7 @@
 
 The layers used for my [Dygma Defy](https://dygma.com/products/dygma-defy) and [Dygma Sonsei](https://dygma.com/products/dygma-sonsei) keyboard.
 
-Sonsei use the same layers format just without the extra keys.
+Sonsei use the same layers format without the extra keys.
 
 ## Default Layer
 
